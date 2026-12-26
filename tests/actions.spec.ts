@@ -1,5 +1,5 @@
 import { Locator, Page, selectors} from '@playwright/test';
-import {  LoginPage } from '../pages/loginPage';
+import {  LoginPage } from '../pages/Ui/loginPage.ts';
 import * as testData from '../test-data/login-test-data.json';
 import{test,expect} from '../fixture/fixture.ts' ;
 
